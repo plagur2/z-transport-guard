@@ -1,0 +1,8 @@
+@EndUserText.label : 'Object Dependency and Clean-Core Reference Graph'
+define table ztrg_obj_ref {
+  key obj_name     : char40 not null;
+  key ref_obj_name : char40 not null;
+  ref_object       : char4;
+  ref_devclass     : char30;
+  api_tier         : zde_trg_tier;
+}

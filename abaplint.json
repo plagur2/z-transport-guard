@@ -1,0 +1,13 @@
+{
+  "global": {
+    "files": "/src/**/*.*"
+  },
+  "syntax": {
+    "version": "v750",
+    "errorNamespace": "^Z"
+  },
+  "rules": {
+    "parser_error": true,
+    "check_syntax": true
+  }
+}

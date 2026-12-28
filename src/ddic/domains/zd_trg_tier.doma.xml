@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DOMA">
+  <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0"><asx:values>
+    <DD01V><DOMNAME>ZD_TRG_TIER</DOMNAME><DDLANGUAGE>E</DDLANGUAGE><DATATYPE>CHAR</DATATYPE><LENG>000001</LENG><DDTEXT>Clean Core Governance Tier</DDTEXT></DD01V>
+    <DD07V_TAB>
+      <DD07V><DOMVALUE_L>1</DOMVALUE_L><DDTEXT>Tier 1 - Cloud Ready</DDTEXT></DD07V>
+      <DD07V><DOMVALUE_L>2</DOMVALUE_L><DDTEXT>Tier 2 - Cloud Enablement Wrapper</DDTEXT></DD07V>
+      <DD07V><DOMVALUE_L>3</DOMVALUE_L><DDTEXT>Tier 3 - Classic / Legacy</DDTEXT></DD07V>
+    </DD07V_TAB>
+  </asx:values></asx:abap>
+</abapGit>

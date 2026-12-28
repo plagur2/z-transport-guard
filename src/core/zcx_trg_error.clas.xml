@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_CLAS"><asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0"><asx:values>
+  <VSEOCLASS><CLSNAME>ZCX_TRG_ERROR</CLSNAME><LANGU>E</LANGU><DESCRIPT>Transport Guard Exception</DESCRIPT></VSEOCLASS>
+</asx:values></asx:abap></abapGit>

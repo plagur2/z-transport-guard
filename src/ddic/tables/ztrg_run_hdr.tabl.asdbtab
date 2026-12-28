@@ -1,0 +1,11 @@
+@EndUserText.label : 'Gatekeeper Evaluation Run Header'
+define table ztrg_run_hdr {
+  key run_id     : char32 not null;
+  trkorr         : char20;
+  exec_mode      : char3;
+  overall_status : zde_trg_status;
+  score          : int4;
+  error_count    : int4;
+  warn_count     : int4;
+  created_by     : char12;
+}

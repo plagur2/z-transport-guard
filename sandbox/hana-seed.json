@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "1.0",
+  "system": {
+    "sysid": "DEV",
+    "mandt": "100",
+    "uname": "DEVELOPER",
+    "langu": "E"
+  },
+  "tables": {
+    "ZTRG_CHECK_CFG": {
+      "keys": ["CHECK_ID"],
+      "description": "Transport Guard Check Configuration",
+      "rows": [
+        { "CHECK_ID": "DEPENDENCY", "IS_ENABLED": "X", "SEVERITY": "E", "ALLOW_WAIVER": "X", "DESCRIPTION": "Missing & $TMP Dependency Analyzer" },
+        { "CHECK_ID": "COLLISION",  "IS_ENABLED": "X", "SEVERITY": "E", "ALLOW_WAIVER": "X", "DESCRIPTION": "Overtaker & Customizing Key Collision" },
+        { "CHECK_ID": "CLEANCORE",  "IS_ENABLED": "X", "SEVERITY": "E", "ALLOW_WAIVER": "X", "DESCRIPTION": "Clean-Core Tier & Ticket Hygiene" }
+      ]
+    },
+    "ZTRG_CTS_HDR": {
+      "keys": ["TRKORR"],
+      "description": "Transport Request Header Metadata",
+      "rows": [
+        { "TRKORR": "DEVK900100", "TRFUNCTION": "K", "TRSTATUS": "R", "AS4USER": "ALICE", "AS4TEXT": "JIRA-101: Base Pricing Hotfix", "IN_QAS": "X", "IN_PRD": "" },
+        { "TRKORR": "DEVK900101", "TRFUNCTION": "K", "TRSTATUS": "D", "AS4USER": "DEVELOPER", "AS4TEXT": "JIRA-204: Clean Tier-1 Order Validator", "IN_QAS": "", "IN_PRD": "" },
+        { "TRKORR": "DEVK900102", "TRFUNCTION": "K", "TRSTATUS": "D", "AS4USER": "BOB", "AS4TEXT": "JIRA-209: Billing Export Enhancement", "IN_QAS": "", "IN_PRD": "" },
+        { "TRKORR": "DEVK900103", "TRFUNCTION": "K", "TRSTATUS": "D", "AS4USER": "CHARLIE", "AS4TEXT": "Quick pricing tweak without ticket", "IN_QAS": "", "IN_PRD": "" },
+        { "TRKORR": "DEVK900104", "TRFUNCTION": "K", "TRSTATUS": "D", "AS4USER": "ALICE", "AS4TEXT": "JIRA-215: Parallel Pricing Work", "IN_QAS": "", "IN_PRD": "" }
+      ]
+    },
+    "ZTRG_CTS_OBJ": {
+      "keys": ["TRKORR", "POS_NO"],
+      "description": "Transport Request Object List",
+      "rows": [
+        { "TRKORR": "DEVK900100", "POS_NO": 1, "PGMID": "R3TR", "OBJECT": "CLAS", "OBJ_NAME": "ZCL_ORDER_PRICING", "DEVCLASS": "Z_SD_CORE", "PKG_TIER": "1", "TABKEY": "" },
+        { "TRKORR": "DEVK900101", "POS_NO": 1, "PGMID": "R3TR", "OBJECT": "CLAS", "OBJ_NAME": "ZCL_ORDER_VALIDATOR", "DEVCLASS": "Z_SD_CLOUD", "PKG_TIER": "1", "TABKEY": "" },
+        { "TRKORR": "DEVK900101", "POS_NO": 2, "PGMID": "R3TR", "OBJECT": "DTEL", "OBJ_NAME": "ZDE_ORDER_SCORE", "DEVCLASS": "Z_SD_CLOUD", "PKG_TIER": "1", "TABKEY": "" },
+        { "TRKORR": "DEVK900102", "POS_NO": 1, "PGMID": "R3TR", "OBJECT": "CLAS", "OBJ_NAME": "ZCL_BILLING_EXPORT", "DEVCLASS": "Z_FI_CORE", "PKG_TIER": "2", "TABKEY": "" },
+        { "TRKORR": "DEVK900103", "POS_NO": 1, "PGMID": "R3TR", "OBJECT": "CLAS", "OBJ_NAME": "ZCL_ORDER_PRICING", "DEVCLASS": "Z_SD_CORE", "PKG_TIER": "1", "TABKEY": "" },
+        { "TRKORR": "DEVK900103", "POS_NO": 2, "PGMID": "R3TR", "OBJECT": "TABU", "OBJ_NAME": "ZSD_PRICE_CFG", "DEVCLASS": "Z_SD_CORE", "PKG_TIER": "1", "TABKEY": "100*" },
+        { "TRKORR": "DEVK900104", "POS_NO": 1, "PGMID": "R3TR", "OBJECT": "CLAS", "OBJ_NAME": "ZCL_ORDER_PRICING", "DEVCLASS": "Z_SD_CORE", "PKG_TIER": "1", "TABKEY": "" }
+      ]
+    },
+    "ZTRG_OBJ_REF": {
+      "keys": ["OBJ_NAME", "REF_OBJ_NAME"],
+      "description": "Object Dependency & Clean-Core Reference Graph",
+      "rows": [
+        { "OBJ_NAME": "ZCL_ORDER_VALIDATOR", "REF_OBJ_NAME": "ZDE_ORDER_SCORE", "REF_OBJECT": "DTEL", "REF_DEVCLASS": "Z_SD_CLOUD", "API_TIER": "1" },
+        { "OBJ_NAME": "ZCL_BILLING_EXPORT", "REF_OBJ_NAME": "ZCL_TEMP_HELPER", "REF_OBJECT": "CLAS", "REF_DEVCLASS": "$TMP", "API_TIER": "2" },
+        { "OBJ_NAME": "ZCL_BILLING_EXPORT", "REF_OBJ_NAME": "ZDE_EXT_TAX_CODE", "REF_OBJECT": "DTEL", "REF_DEVCLASS": "Z_FI_CORE", "API_TIER": "1" },
+        { "OBJ_NAME": "ZCL_ORDER_PRICING", "REF_OBJ_NAME": "BSEG", "REF_OBJECT": "TABL", "REF_DEVCLASS": "FBAS", "API_TIER": "3" }
+      ]
+    },
+    "ZTRG_REMOTE_VER": {
+      "keys": ["SYS_ROLE", "OBJ_NAME"],
+      "description": "Remote QAS/PRD Object Version Catalog",
+      "rows": [
+        { "SYS_ROLE": "QAS", "OBJ_NAME": "ZCL_ORDER_PRICING", "VERSNO": 4, "LAST_TRKORR": "DEVK900100" },
+        { "SYS_ROLE": "PRD", "OBJ_NAME": "ZCL_ORDER_PRICING", "VERSNO": 3, "LAST_TRKORR": "DEVK900088" },
+        { "SYS_ROLE": "QAS", "OBJ_NAME": "ZCL_BILLING_EXPORT", "VERSNO": 2, "LAST_TRKORR": "DEVK900070" }
+      ]
+    },
+    "ZTRG_RUN_HDR": {
+      "keys": ["RUN_ID"],
+      "description": "Gatekeeper Evaluation Run Header",
+      "rows": []
+    },
+    "ZTRG_RUN_ITEM": {
+      "keys": ["RUN_ID", "ITEM_NO"],
+      "description": "Gatekeeper Evaluation Run Findings",
+      "rows": []
+    },
+    "ZTRG_WAIVER": {
+      "keys": ["WAIVER_ID"],
+      "description": "Approved Emergency Waiver Ledger",
+      "rows": []
+    }
+  },
+  "mockFunctionModules": {},
+  "scenarios": [
+    {
+      "id": "trg-eval-clean",
+      "title": "Evaluate Clean Tier-1 TR (DEVK900101 -> GREEN)",
+      "className": "ZCL_TRG_ORCHESTRATOR",
+      "methodName": "ZIF_TRG_SERVICE~EVALUATE_TRANSPORT",
+      "inputs": {
+        "IV_TRKORR": "DEVK900101",
+        "IV_MODE": "SIM"
+      }
+    },
+    {
+      "id": "trg-eval-dep-block",
+      "title": "Evaluate Broken Dependencies TR (DEVK900102 -> RED)",
+      "className": "ZCL_TRG_ORCHESTRATOR",
+      "methodName": "ZIF_TRG_SERVICE~EVALUATE_TRANSPORT",
+      "inputs": {
+        "IV_TRKORR": "DEVK900102",
+        "IV_MODE": "REL"
+      }
+    },
+    {
+      "id": "trg-eval-collision",
+      "title": "Evaluate Overtaker + Clean-Core TR (DEVK900103 -> RED)",
+      "className": "ZCL_TRG_ORCHESTRATOR",
+      "methodName": "ZIF_TRG_SERVICE~EVALUATE_TRANSPORT",
+      "inputs": {
+        "IV_TRKORR": "DEVK900103",
+        "IV_MODE": "REL"
+      }
+    },
+    {
+      "id": "trg-grant-waiver",
+      "title": "Grant Waiver on DEVK900102 (DEP_MISSING_TARGET)",
+      "className": "ZCL_TRG_ORCHESTRATOR",
+      "methodName": "ZIF_TRG_SERVICE~GRANT_WAIVER",
+      "inputs": {
+        "IV_TRKORR": "DEVK900102",
+        "IV_RULE_CODE": "DEP_MISSING_TARGET",
+        "IV_OBJ_NAME": "ZDE_EXT_TAX_CODE",
+        "IV_REASON": "Emergency hotfix approved by Release Manager"
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+@EndUserText.label : 'Transport Request Header Metadata'
+define table ztrg_cts_hdr {
+  key trkorr : char20 not null;
+  trfunction : char1;
+  trstatus   : char1;
+  as4user    : char12;
+  as4text    : char60;
+  in_qas     : char1;
+  in_prd     : char1;
+}

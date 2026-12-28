@@ -1,0 +1,11 @@
+@EndUserText.label : 'Transport Request Object List'
+define table ztrg_cts_obj {
+  key trkorr : char20 not null;
+  key pos_no : int4 not null;
+  pgmid      : char4;
+  object     : char4;
+  obj_name   : char40;
+  devclass   : char30;
+  pkg_tier   : zde_trg_tier;
+  tabkey     : char40;
+}

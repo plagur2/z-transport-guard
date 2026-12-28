@@ -1,0 +1,7 @@
+@EndUserText.label : 'Remote QAS/PRD Object Version Catalog'
+define table ztrg_remote_ver {
+  key sys_role : char3 not null;
+  key obj_name : char40 not null;
+  versno       : int4;
+  last_trkorr  : char20;
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG"><asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0"><asx:values>
+  <T100A><ARBGB>ZMSG_TRG</ARBGB><MASTERLANG>E</MASTERLANG><STEXT>Transport Guard Messages</STEXT></T100A>
+  <T100>
+    <T100><SPRSL>E</SPRSL><ARBGB>ZMSG_TRG</ARBGB><MSGNR>001</MSGNR><TEXT>Transport &amp;1 not found in CTS catalog.</TEXT></T100>
+    <T100><SPRSL>E</SPRSL><ARBGB>ZMSG_TRG</ARBGB><MSGNR>002</MSGNR><TEXT>Release of &amp;1 blocked: &amp;2 critical finding(s) detected.</TEXT></T100>
+    <T100><SPRSL>E</SPRSL><ARBGB>ZMSG_TRG</ARBGB><MSGNR>003</MSGNR><TEXT>Release of &amp;1 allowed (Score &amp;2/100).</TEXT></T100>
+    <T100><SPRSL>E</SPRSL><ARBGB>ZMSG_TRG</ARBGB><MSGNR>004</MSGNR><TEXT>Waiver &amp;1 granted for &amp;2 / &amp;3.</TEXT></T100>
+  </T100>
+</asx:values></asx:abap></abapGit>

@@ -1,0 +1,10 @@
+@EndUserText.label : 'Approved Emergency Waiver Ledger'
+define table ztrg_waiver {
+  key waiver_id : char32 not null;
+  trkorr        : char20;
+  rule_code     : char30;
+  obj_name      : char40;
+  reason_txt    : char120;
+  approved_by   : char12;
+  status        : char10;
+}

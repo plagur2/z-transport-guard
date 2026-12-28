@@ -1,0 +1,13 @@
+@EndUserText.label : 'Gatekeeper Evaluation Run Findings'
+define table ztrg_run_item {
+  key run_id   : char32 not null;
+  key item_no  : int4 not null;
+  check_id     : char20;
+  rule_code    : char30;
+  severity     : zde_trg_severity;
+  obj_name     : char40;
+  ref_obj_name : char40;
+  conflict_tr  : char20;
+  waived_flag  : char1;
+  message_txt  : char120;
+}

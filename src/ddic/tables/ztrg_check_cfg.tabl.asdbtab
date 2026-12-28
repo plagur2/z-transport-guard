@@ -1,0 +1,8 @@
+@EndUserText.label : 'Transport Guard Check Configuration'
+define table ztrg_check_cfg {
+  key check_id : char20 not null;
+  is_enabled   : char1;
+  severity     : zde_trg_severity;
+  allow_waiver : char1;
+  description  : char60;
+}

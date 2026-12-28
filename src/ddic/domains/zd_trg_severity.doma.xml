@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DOMA">
+  <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0"><asx:values>
+    <DD01V><DOMNAME>ZD_TRG_SEVERITY</DOMNAME><DDLANGUAGE>E</DDLANGUAGE><DATATYPE>CHAR</DATATYPE><LENG>000001</LENG><DDTEXT>Transport Guard Finding Severity</DDTEXT></DD01V>
+    <DD07V_TAB>
+      <DD07V><DOMVALUE_L>E</DOMVALUE_L><DDTEXT>Error - Blocking</DDTEXT></DD07V>
+      <DD07V><DOMVALUE_L>W</DOMVALUE_L><DDTEXT>Warning - Non-Blocking</DDTEXT></DD07V>
+      <DD07V><DOMVALUE_L>I</DOMVALUE_L><DDTEXT>Info</DDTEXT></DD07V>
+    </DD07V_TAB>
+  </asx:values></asx:abap>
+</abapGit>

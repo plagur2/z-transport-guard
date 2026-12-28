@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL">
+  <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0"><asx:values>
+    <DD04V><ROLLNAME>ZDE_TRG_SEVERITY</ROLLNAME><DDLANGUAGE>E</DDLANGUAGE><DOMNAME>ZD_TRG_SEVERITY</DOMNAME><DDTEXT>Finding Severity</DDTEXT><SCRTEXT_S>Sev.</SCRTEXT_S><SCRTEXT_M>Severity</SCRTEXT_M><SCRTEXT_L>Finding Severity</SCRTEXT_L></DD04V>
+  </asx:values></asx:abap>
+</abapGit>
